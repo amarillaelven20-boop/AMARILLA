@@ -1,0 +1,86 @@
+body{
+    margin:0;
+    font-family:Arial;
+    background: linear-gradient(135deg,#3a7bd5,#00d2ff);
+    color:white;
+}
+
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+    background:rgba(0,0,0,0.3);
+}
+
+.nav-links a{
+    margin-left:20px;
+    text-decoration:none;
+    color:white;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    color:yellow;
+}
+
+
+.home-card{
+    max-width:500px;
+    margin:60px auto;
+    text-align:center;
+    padding:30px;
+    background:rgba(255,255,255,0.1);
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+}
+
+.profile{
+    width:130px;
+    border-radius:50%;
+    margin-bottom:15px;
+}
+
+
+.skills-container{
+    height:80vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    border:1px solid rgb(137, 219, 252);
+    border-radius:10px;
+    width:400px;
+    margin:auto;
+}
+
+
+.skills{
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+}
+
+
+.skill-card{
+    background:#59bcf5;
+    border:1px solid rgb(191, 241, 253);
+    padding:10px 30px;
+    border-radius:10px;
+}
+
+@media (max-width:600px){
+
+.navbar{
+flex-direction:column;
+align-items:center;
+}
+
+.skills{
+flex-direction:column;
+align-items:center;
+}
+
+}
